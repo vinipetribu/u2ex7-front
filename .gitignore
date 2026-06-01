@@ -1,0 +1,30 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Frontend env
+.env
+.env.local
+.env.*.local
+
+# Maven / Java
+.m2/
+backend/target/
+*.class
+
+# Banco local H2
+backend/data/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/

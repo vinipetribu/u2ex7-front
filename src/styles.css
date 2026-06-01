@@ -1,0 +1,284 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #14213d;
+  background:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.35), transparent 28%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.2), transparent 30%),
+    linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 32px 18px 56px;
+}
+
+.hero-card {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid rgba(20, 33, 61, 0.08);
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #b45309;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 5vw, 4.1rem);
+  line-height: 0.95;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+}
+
+.hero-copy {
+  max-width: 60ch;
+  margin: 16px 0 0;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.alert {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  font-weight: 600;
+}
+
+.alert.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.alert.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.panel {
+  margin-top: 28px;
+  padding: 24px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 22px;
+}
+
+thead {
+  background: #e0f2fe;
+}
+
+th,
+td {
+  padding: 16px 18px;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(248, 250, 252, 0.9);
+}
+
+tbody tr:hover {
+  background: rgba(255, 247, 237, 0.95);
+}
+
+th {
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0f172a;
+}
+
+td {
+  color: #334155;
+}
+
+.empty-state {
+  text-align: center;
+  color: #64748b;
+}
+
+.icon-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: #eff6ff;
+  color: #1d4ed8;
+  transition: transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease;
+}
+
+.icon-button:hover,
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.icon-button:active,
+.button:active {
+  transform: translateY(1px);
+  opacity: 0.95;
+}
+
+.icon-button svg {
+  width: 19px;
+  height: 19px;
+  fill: currentColor;
+}
+
+.icon-button.danger {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.icon-button.accent {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.field span {
+  font-size: 0.92rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid rgba(100, 116, 139, 0.28);
+  border-radius: 16px;
+  background: #fff;
+  color: #0f172a;
+}
+
+.field input[readonly] {
+  background: #f8fafc;
+}
+
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.button {
+  padding: 12px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease;
+}
+
+.button.ghost {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.button.primary {
+  background: linear-gradient(135deg, #ea580c 0%, #f59e0b 100%);
+  color: #fff7ed;
+  box-shadow: 0 16px 28px rgba(234, 88, 12, 0.26);
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    padding: 18px 12px 36px;
+  }
+
+  .hero-card,
+  .panel {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .panel-header {
+    flex-direction: column;
+  }
+
+  .footer-actions {
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

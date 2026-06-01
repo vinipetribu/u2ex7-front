@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD de Meio de Pagamento</title>
+    <script>
+      const isLocalFile = window.location.protocol === "file:";
+      const isBuiltPage = window.location.pathname.endsWith("/dist/index.html");
+
+      if (isLocalFile && !isBuiltPage) {
+        window.location.replace("./dist/index.html");
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+  </html>
